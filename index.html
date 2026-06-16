@@ -134,6 +134,9 @@
   .prize svg { flex:none; }
   .prize .ptxt h3 { margin:0 0 3px; color:var(--navy-deep); font-size:24px; }
   .prize .ptxt p { margin:0; font-size:15px; color:#3A2E1A; }
+  .prize .prizes { list-style:none; margin:9px 0 0; padding:0; }
+  .prize .prizes li { display:flex; align-items:center; gap:10px; padding:3px 0; font-size:15.5px; color:var(--navy-deep); font-weight:500; }
+  .prize .pl { flex:none; display:inline-grid; place-items:center; min-width:34px; height:22px; padding:0 9px; background:var(--navy); color:#fff; border-radius:999px; font-family:var(--disp); font-weight:700; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
 
   .scorecard { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:16px; }
   .scorecard .row {
@@ -276,8 +279,12 @@
       </g>
     </svg>
     <div class="ptxt">
-      <h3>There's a prize for the champion</h3>
-      <p>Top the combined leaderboard when the Final whistle blows and the prize is yours. May the best picks win.</p>
+      <h3>Prizes for the top three</h3>
+      <ul class="prizes">
+        <li><span class="pl">1st</span> $150 gift certificate to The Keg Steakhouse</li>
+        <li><span class="pl">2nd</span> $30 Starbucks gift card</li>
+        <li><span class="pl">3rd</span> $15 Starbucks gift card</li>
+      </ul>
     </div>
   </div>
 
